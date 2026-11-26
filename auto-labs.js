@@ -52,5 +52,22 @@ const AUTO_LABS = [
   "path": "ask-electrophorus.html",
   "auto": true,
   "added": "2026-10-04"
+ },
+ {
+  "id": "solar-3dlab",
+  "subject": "earth",
+  "unit": "태양계",
+  "grade": "중1",
+  "tags": [
+   "sim",
+   "3d"
+  ],
+  "title": "태양계 3D 복습 실험실",
+  "desc": "태양계 천체, 태양의 표면과 활동, 지구의 자전과 공전, 달의 위상, 일식과 월식을 교과서 그림 순서대로 3D로 돌려 보며 본문을 빈칸으로 복습합니다.",
+  "url": "https://scienceisjo.github.io/solar-system/10-3d-lab.html",
+  "repo": "solar-system",
+  "path": "10-3d-lab.html",
+  "auto": true,
+  "added": "2026-11-26"
  }
 ];
